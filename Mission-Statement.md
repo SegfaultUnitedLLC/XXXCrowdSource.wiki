@@ -1,0 +1,1 @@
+Encouraging higher quality porn with a new model of compensation and protection of performers.
